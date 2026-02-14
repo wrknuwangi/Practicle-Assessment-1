@@ -1,0 +1,84 @@
+
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Collaboration UI</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet" />
+
+    <style>
+        .text-purple {
+            color: purple !important;
+        }
+
+
+        main {
+            text-align: left;
+        }
+
+
+        .chat-image-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+
+        .chat-bg-circle {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            width: 350px;
+            height: 350px;
+            background-color: green;
+            border-top-left-radius: 250px;
+            border-top-right-radius: 250px;
+            border-bottom-right-radius: 0;
+            border-bottom-left-radius: 250px;
+
+            z-index: 1;
+        }
+
+        .chat-image-wrapper img {
+            position: relative;
+            z-index: 2;
+            max-width: 100%;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="py-5 px-3">
+        <div class="row">
+            <div class="col pr-5">
+                <i class="fa-solid fa-arrows-down-to-people"></i>
+                <p><b>COLLABORATION</b></p>
+                <h1 class="display-5 fw-bold mb-4">
+                    Communicate in countless ways from one place.
+                </h1>
+                <p class="lead mb-4">
+                    Slack is built for bringing people and information together. Type things out. Talk things out.
+                    Invite external organizations into the conversation.
+                </p>
+
+                <div class="d-flex justify-content-start gap-3 mb-5 flex-wrap">
+                    <button class="btn text-purple px-4">80%</button>
+                    <button class="btn btn-outline-purple px-4">of the Fortune 100 use Slack Connect to work with
+                        partners and customers.</button>
+                </div>
+            </div>
+            <div class="col d-flex justify-content-center align-items-center">
+                <div class="chat-image-wrapper">
+                    <div class="chat-bg-circle"></div>
+                    <img src="img/chat.webp" alt="Chat Image" width="70%">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"></script>
+</body>
+
+</html>

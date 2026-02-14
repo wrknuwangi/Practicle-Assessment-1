@@ -1,0 +1,120 @@
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Slack UI Bootstrap</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet" />
+
+    <style>
+        .text-purple {
+            color: purple !important;
+        }
+
+        .btn-outline-purple {
+            color: purple;
+            border-color: purple;
+        }
+
+        .btn-outline-purple:hover,
+        .btn-outline-purple:focus {
+            background-color: purple;
+            color: white;
+            border-color: purple;
+        }
+
+        .btn-purple {
+            background-color: purple;
+            color: white;
+            border: none;
+        }
+
+        .btn-purple:hover,
+        .btn-purple:focus {
+            background-color: darkviolet;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white px-3 px-lg-5 py-3 shadow-sm">
+        <a class="navbar-brand" href="#"><img src="img/Logo.png" alt="Slack Logo" style="height:32px;"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-dark" href="#" role="button"
+                        data-bs-toggle="dropdown">Features</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Feature 1</a></li>
+                        <li><a class="dropdown-item" href="#">Feature 2</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-dark" href="#" role="button"
+                        data-bs-toggle="dropdown">Solutions</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Solution 1</a></li>
+                        <li><a class="dropdown-item" href="#">Solution 2</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link text-dark" href="#">Enterprise</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-dark" href="#" role="button"
+                        data-bs-toggle="dropdown">Resources</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Resource 1</a></li>
+                        <li><a class="dropdown-item" href="#">Resource 2</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link text-dark" href="#">Pricing</a></li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-2 flex-wrap mt-3 mt-lg-0">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <button class="btn btn-link text-dark">Sign in</button>
+                <button class="btn btn-outline-purple">Talk to Sales</button>
+                <button class="btn btn-purple">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+   
+    <main class="text-center py-5 px-3">
+        <h1 class="display-5 fw-bold mb-4">
+            Where <span class="text-purple">Work</span> Happens
+        </h1>
+        <p class="lead mb-4">
+            Start a conversation. Close your next deal.<br>
+            Team up with AI agents. It all happens in Slack.
+        </p>
+
+        <div class="d-flex justify-content-center gap-3 mb-5 flex-wrap">
+            <button class="btn btn-purple px-4">Get Started</button>
+            <button class="btn btn-outline-purple px-4">Find Your Plan →</button>
+        </div>
+    </main>
+
+   
+    <footer class="py-4">
+        <div class="d-flex justify-content-center align-items-center gap-5 flex-wrap">
+            <img src="img/gm.png" alt="GM" style="height:40px" />
+            <img src="img/c2.png" alt="OpenAI" style="height:40px" />
+            <img src="img/c3.webp" alt="Target" style="height:40px" />
+            <img src="img/c4.png" alt="Paramount" style="height:40px" />
+            <img src="img/c5.png" alt="Stripe" style="height:40px" />
+            <img src="img/c6.png" alt="IBM" style="height:40px" />
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"></script>
+</body>
+
+</html> 
